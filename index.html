@@ -190,6 +190,7 @@ body:has(.rpt.rpt-light) { background: #e9eef6 }
   .rpt-pvbar { display:none !important }
   .pp-page { box-shadow:none; max-width:none; padding: 0; break-after: page; page-break-after: always }
 }
+.rpt-pickprompt { text-align:center; margin: 18px auto 0; padding: 12px 16px; max-width: 520px; border:1px dashed var(--line); border-radius: 14px; color: var(--ink2); font-size: 14px }
 @media print { .rpt-side { display:none !important } }
 .rpt-foldbar { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin: 6px 0 12px; color: var(--ink2); font-size: var(--cds-font-size-caption); text-transform:uppercase; letter-spacing:.06em }
 .rpt-foldbar span { margin-right:auto }
@@ -393,20 +394,21 @@ body:has(.rpt.rpt-light) { background: #e9eef6 }
       </label>
       <label class="rpt-pl">Grade
         <select id="grade-pick" class="dash-select rpt-sel" aria-label="Grade">
-          <option value="Grade 1" selected>Grade 1</option><option value="Grade 2">Grade 2</option><option value="Grade 3">Grade 3</option><option value="Grade 4">Grade 4</option><option value="Grade 5">Grade 5</option><option value="Grade 6">Grade 6</option><option value="Grade 7">Grade 7</option>
+          <option value="" selected disabled>Select grade</option><option value="Grade 1">Grade 1</option><option value="Grade 2">Grade 2</option><option value="Grade 3">Grade 3</option><option value="Grade 4">Grade 4</option><option value="Grade 5">Grade 5</option><option value="Grade 6">Grade 6</option><option value="Grade 7">Grade 7</option>
         </select>
       </label>
       <label class="rpt-pl">Class
         <select id="class-pick" class="dash-select rpt-sel" aria-label="Class">
-          <option value="All" selected>All classes</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option><option value="I">I</option><option value="J">J</option>
+          <option value="" selected disabled>Select class</option><option value="All">All classes</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option><option value="I">I</option><option value="J">J</option>
         </select>
       </label>
     </div>
     <div class="rpt-terms" role="group" aria-label="Choose term">
       <button type="button" data-term="Term 1" aria-pressed="false">Term 1</button>
       <button type="button" data-term="Term 2" aria-pressed="false">Term 2</button>
-      <button type="button" data-term="Term 3" aria-pressed="true">Term 3</button>
+      <button type="button" data-term="Term 3" aria-pressed="false">Term 3</button>
     </div>
+    <p class="rpt-pickprompt" id="pick-prompt">Select a grade, class and term to see results.</p>
     <label class="rpt-check"><input type="checkbox" id="print-school"> Include the whole-school rankings when exporting to PDF</label>
   </header>
 
@@ -1062,7 +1064,7 @@ dash.calc('learning_areas', {
 
 <script>
 window.RPT = {
-  year: '2026', grade: 'Grade 1', cls: 'All', term: 'Term 3',
+  year: '2026', grade: '', cls: '', term: '',
   TERMS: ['Term 1', 'Term 2', 'Term 3'],
   TERM_COLORS: { 'Term 1': 'var(--t1)', 'Term 2': 'var(--t2)', 'Term 3': 'var(--t3)' },
   names: [],
@@ -1123,19 +1125,28 @@ window.RPT = {
     const mode = n === 0 ? 'sample' : n === letters.length ? 'entered' : 'mixed';
     document.querySelectorAll('.rpt-mode').forEach((p) => { p.hidden = p.dataset.mode !== mode; });
     document.querySelectorAll('#g7-note').forEach((p) => { p.hidden = !this.excluded(); });
-    document.querySelectorAll('#takeaway').forEach((p) => { p.hidden = this.excluded(); });
+    document.querySelectorAll('#takeaway').forEach((p) => { p.hidden = this.excluded() || !this.picked(); });
   },
   syncControls() {
     document.querySelectorAll('#grade-pick').forEach((s) => { s.value = this.grade; });
     document.querySelectorAll('#class-pick').forEach((s) => { s.value = this.cls; });
     document.querySelectorAll('.rpt-terms button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.term === this.term)));
   },
-  redraw() { this.applyMode(); this.names.forEach((n) => dash.draw(n)); },
+  // results stay hidden until a grade, class and term are all picked
+  SCOPED: ['takeaway', 'headline', 'pass-trend', 'attendance', 'homework', 'report-card', 'promotion', 'pupils-register', 'class-directory', 'school-top', 'league', 'teacher-performance', 'subjects', 'improvement', 'students', 'units', 'learning-areas'],
+  picked() { return !!(this.grade && this.cls && this.term); },
+  updatePicked() {
+    const ok = this.picked();
+    this.SCOPED.forEach((id) => document.querySelectorAll('#' + id).forEach((el) => { el.hidden = !ok; }));
+    document.querySelectorAll('#pick-prompt').forEach((el) => { el.hidden = ok; });
+  },
+  redraw() { this.updatePicked(); this.applyMode(); this.names.forEach((n) => dash.draw(n)); },
   // clicking a term in a chart works like the term buttons
   pickTerm(t) { document.querySelectorAll('.rpt-terms button').forEach((b) => { if (b.dataset.term === t) b.click(); }); },
   viewAs: '',
 };
 
+RPT.updatePicked();
 dash.onData(() => RPT.applyMode());
 
 document.querySelectorAll('#grade-pick').forEach((s) => s.addEventListener('change', () => { RPT.grade = s.value; RPT.redraw(); }));
@@ -1853,9 +1864,9 @@ const onFormChange = () => { dash.draw('marks-list'); dash.draw('lessons-list');
 document.querySelectorAll('#f-year, #f-grade, #f-class, #f-term').forEach((s) => s.addEventListener('change', onFormChange));
 // keep the entry form on the class being viewed
 const followView = () => {
-  document.querySelectorAll('#f-grade').forEach((x) => { x.value = RPT.grade; });
-  if (RPT.cls !== 'All') document.querySelectorAll('#f-class').forEach((x) => { x.value = RPT.cls; });
-  document.querySelectorAll('#f-term').forEach((x) => { x.value = RPT.term; });
+  if (RPT.grade) document.querySelectorAll('#f-grade').forEach((x) => { x.value = RPT.grade; });
+  if (RPT.cls && RPT.cls !== 'All') document.querySelectorAll('#f-class').forEach((x) => { x.value = RPT.cls; });
+  if (RPT.term) document.querySelectorAll('#f-term').forEach((x) => { x.value = RPT.term; });
   document.querySelectorAll('#f-year').forEach((x) => { x.value = RPT.year; });
   onFormChange();
 };
