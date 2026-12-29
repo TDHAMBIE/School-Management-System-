@@ -11,7 +11,8 @@
 html, body { margin: 0 }
 body { background: #0b0c1a; font-family: var(--font-anthropic-sans); }
 body:has(.rpt.rpt-light) { background: #e9eef6 }
-#dash-root { max-width: 1440px; margin: 0 auto; padding: 12px }
+#dash-root { max-width: none; margin: 0; padding: 0 }
+#dash-root > .rpt { border-radius: 0; min-height: 100vh }
 .dash-select { font: inherit; font-size: 13px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(127,127,127,.35); background: #fff; color: #0f1a33; max-width: 100% }
 .dash-skeleton:empty { min-height: 80px; border-radius: 12px; background: linear-gradient(90deg, rgba(127,127,127,.06), rgba(127,127,127,.16), rgba(127,127,127,.06)); background-size: 200% 100%; animation: sk 1.2s linear infinite }
 @keyframes sk { to { background-position: -200% 0 } }
