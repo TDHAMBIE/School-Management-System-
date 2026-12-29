@@ -1,0 +1,253 @@
+grade,term,subject,learning_area
+Grade 1,Term 1,English,Punctuation
+Grade 1,Term 1,English,Creative writing
+Grade 1,Term 2,English,Phonics and spelling
+Grade 1,Term 2,English,Reading comprehension
+Grade 1,Term 3,English,Listening and speaking
+Grade 1,Term 3,English,Poetry
+Grade 1,Term 1,Mathematics,Multiplication tables
+Grade 1,Term 1,Mathematics,Addition and subtraction
+Grade 1,Term 2,Mathematics,Number and place value
+Grade 1,Term 2,Mathematics,Fractions
+Grade 1,Term 3,Mathematics,Shapes and space
+Grade 1,Term 3,Mathematics,Measurement
+Grade 1,Term 1,Shona,Tsumo nemadimikira
+Grade 1,Term 1,Shona,Nyaya nengano
+Grade 1,Term 2,Shona,Kunyora rondedzero
+Grade 1,Term 2,Shona,Mitauro yechivanhu
+Grade 1,Term 3,Shona,Detembo
+Grade 1,Term 3,Shona,Kuverenga
+Grade 1,Term 1,Science & Technology,Simple machines
+Grade 1,Term 1,Science & Technology,Energy
+Grade 1,Term 2,Science & Technology,Materials
+Grade 1,Term 2,Science & Technology,Weather
+Grade 1,Term 3,Science & Technology,Plants and growth
+Grade 1,Term 3,Science & Technology,Living things
+Grade 1,Term 1,Social Science,Maps and directions
+Grade 1,Term 1,Social Science,Our school
+Grade 1,Term 2,Social Science,Heritage and culture
+Grade 1,Term 2,Social Science,Transport and communication
+Grade 1,Term 3,Social Science,National symbols
+Grade 1,Term 3,Social Science,My family and community
+Grade 1,Term 1,PE & Arts,Ball skills
+Grade 1,Term 1,PE & Arts,Drama
+Grade 1,Term 2,PE & Arts,Athletics
+Grade 1,Term 2,PE & Arts,Drawing and colour
+Grade 1,Term 3,PE & Arts,Music and rhythm
+Grade 1,Term 3,PE & Arts,Traditional dance
+Grade 2,Term 1,English,Letter writing
+Grade 2,Term 1,English,Phonics and spelling
+Grade 2,Term 2,English,Creative writing
+Grade 2,Term 2,English,Grammar: nouns and verbs
+Grade 2,Term 3,English,Listening and speaking
+Grade 2,Term 3,English,Punctuation
+Grade 2,Term 1,Mathematics,Money
+Grade 2,Term 1,Mathematics,Addition and subtraction
+Grade 2,Term 2,Mathematics,Measurement
+Grade 2,Term 2,Mathematics,Multiplication tables
+Grade 2,Term 3,Mathematics,Shapes and space
+Grade 2,Term 3,Mathematics,Fractions
+Grade 2,Term 1,Shona,Kunyora rondedzero
+Grade 2,Term 1,Shona,Nyaya nengano
+Grade 2,Term 2,Shona,Girama
+Grade 2,Term 2,Shona,Tsumo nemadimikira
+Grade 2,Term 3,Shona,Mitauro yechivanhu
+Grade 2,Term 3,Shona,Detembo
+Grade 2,Term 1,Science & Technology,Weather
+Grade 2,Term 1,Science & Technology,The human body
+Grade 2,Term 2,Science & Technology,Materials
+Grade 2,Term 2,Science & Technology,Living things
+Grade 2,Term 3,Science & Technology,Simple machines
+Grade 2,Term 3,Science & Technology,Health and hygiene
+Grade 2,Term 1,Social Science,My family and community
+Grade 2,Term 1,Social Science,Heritage and culture
+Grade 2,Term 2,Social Science,Our school
+Grade 2,Term 2,Social Science,National symbols
+Grade 2,Term 3,Social Science,Maps and directions
+Grade 2,Term 3,Social Science,Transport and communication
+Grade 2,Term 1,PE & Arts,Ball skills
+Grade 2,Term 1,PE & Arts,Music and rhythm
+Grade 2,Term 2,PE & Arts,Traditional dance
+Grade 2,Term 2,PE & Arts,Indigenous games
+Grade 2,Term 3,PE & Arts,Drawing and colour
+Grade 2,Term 3,PE & Arts,Athletics
+Grade 3,Term 1,English,Listening and speaking
+Grade 3,Term 1,English,Punctuation
+Grade 3,Term 2,English,Letter writing
+Grade 3,Term 2,English,Grammar: nouns and verbs
+Grade 3,Term 3,English,Creative writing
+Grade 3,Term 3,English,Phonics and spelling
+Grade 3,Term 1,Mathematics,Money
+Grade 3,Term 1,Mathematics,Fractions
+Grade 3,Term 2,Mathematics,Data handling
+Grade 3,Term 2,Mathematics,Addition and subtraction
+Grade 3,Term 3,Mathematics,Shapes and space
+Grade 3,Term 3,Mathematics,Multiplication tables
+Grade 3,Term 1,Shona,Mitauro yechivanhu
+Grade 3,Term 1,Shona,Kunyora rondedzero
+Grade 3,Term 2,Shona,Detembo
+Grade 3,Term 2,Shona,Kuverenga
+Grade 3,Term 3,Shona,Nyaya nengano
+Grade 3,Term 3,Shona,Girama
+Grade 3,Term 1,Science & Technology,Health and hygiene
+Grade 3,Term 1,Science & Technology,Simple machines
+Grade 3,Term 2,Science & Technology,Living things
+Grade 3,Term 2,Science & Technology,Plants and growth
+Grade 3,Term 3,Science & Technology,The human body
+Grade 3,Term 3,Science & Technology,Weather
+Grade 3,Term 1,Social Science,National symbols
+Grade 3,Term 1,Social Science,Rights and responsibilities
+Grade 3,Term 2,Social Science,Heritage and culture
+Grade 3,Term 2,Social Science,Our school
+Grade 3,Term 3,Social Science,Maps and directions
+Grade 3,Term 3,Social Science,Transport and communication
+Grade 3,Term 1,PE & Arts,Indigenous games
+Grade 3,Term 1,PE & Arts,Ball skills
+Grade 3,Term 2,PE & Arts,Athletics
+Grade 3,Term 2,PE & Arts,Drawing and colour
+Grade 3,Term 3,PE & Arts,Music and rhythm
+Grade 3,Term 3,PE & Arts,Drama
+Grade 4,Term 1,English,Punctuation
+Grade 4,Term 1,English,Poetry
+Grade 4,Term 2,English,Phonics and spelling
+Grade 4,Term 2,English,Grammar: nouns and verbs
+Grade 4,Term 3,English,Creative writing
+Grade 4,Term 3,English,Letter writing
+Grade 4,Term 1,Mathematics,Fractions
+Grade 4,Term 1,Mathematics,Money
+Grade 4,Term 2,Mathematics,Addition and subtraction
+Grade 4,Term 2,Mathematics,Number and place value
+Grade 4,Term 3,Mathematics,Shapes and space
+Grade 4,Term 3,Mathematics,Multiplication tables
+Grade 4,Term 1,Shona,Kuverenga
+Grade 4,Term 1,Shona,Tsumo nemadimikira
+Grade 4,Term 2,Shona,Girama
+Grade 4,Term 2,Shona,Nyaya nengano
+Grade 4,Term 3,Shona,Detembo
+Grade 4,Term 3,Shona,Kunyora rondedzero
+Grade 4,Term 1,Science & Technology,Energy
+Grade 4,Term 1,Science & Technology,Simple machines
+Grade 4,Term 2,Science & Technology,Plants and growth
+Grade 4,Term 2,Science & Technology,Materials
+Grade 4,Term 3,Science & Technology,Health and hygiene
+Grade 4,Term 3,Science & Technology,Living things
+Grade 4,Term 1,Social Science,My family and community
+Grade 4,Term 1,Social Science,Maps and directions
+Grade 4,Term 2,Social Science,Rights and responsibilities
+Grade 4,Term 2,Social Science,Our school
+Grade 4,Term 3,Social Science,National symbols
+Grade 4,Term 3,Social Science,Heritage and culture
+Grade 4,Term 1,PE & Arts,Drawing and colour
+Grade 4,Term 1,PE & Arts,Indigenous games
+Grade 4,Term 2,PE & Arts,Music and rhythm
+Grade 4,Term 2,PE & Arts,Drama
+Grade 4,Term 3,PE & Arts,Traditional dance
+Grade 4,Term 3,PE & Arts,Athletics
+Grade 5,Term 1,English,Listening and speaking
+Grade 5,Term 1,English,Creative writing
+Grade 5,Term 2,English,Phonics and spelling
+Grade 5,Term 2,English,Punctuation
+Grade 5,Term 3,English,Grammar: nouns and verbs
+Grade 5,Term 3,English,Letter writing
+Grade 5,Term 1,Mathematics,Data handling
+Grade 5,Term 1,Mathematics,Money
+Grade 5,Term 2,Mathematics,Measurement
+Grade 5,Term 2,Mathematics,Number and place value
+Grade 5,Term 3,Mathematics,Multiplication tables
+Grade 5,Term 3,Mathematics,Addition and subtraction
+Grade 5,Term 1,Shona,Mitauro yechivanhu
+Grade 5,Term 1,Shona,Girama
+Grade 5,Term 2,Shona,Detembo
+Grade 5,Term 2,Shona,Kuverenga
+Grade 5,Term 3,Shona,Kunyora rondedzero
+Grade 5,Term 3,Shona,Nyaya nengano
+Grade 5,Term 1,Science & Technology,Weather
+Grade 5,Term 1,Science & Technology,Living things
+Grade 5,Term 2,Science & Technology,Plants and growth
+Grade 5,Term 2,Science & Technology,Simple machines
+Grade 5,Term 3,Science & Technology,Health and hygiene
+Grade 5,Term 3,Science & Technology,The human body
+Grade 5,Term 1,Social Science,Heritage and culture
+Grade 5,Term 1,Social Science,Rights and responsibilities
+Grade 5,Term 2,Social Science,My family and community
+Grade 5,Term 2,Social Science,Maps and directions
+Grade 5,Term 3,Social Science,Our school
+Grade 5,Term 3,Social Science,Transport and communication
+Grade 5,Term 1,PE & Arts,Indigenous games
+Grade 5,Term 1,PE & Arts,Athletics
+Grade 5,Term 2,PE & Arts,Traditional dance
+Grade 5,Term 2,PE & Arts,Drama
+Grade 5,Term 3,PE & Arts,Drawing and colour
+Grade 5,Term 3,PE & Arts,Ball skills
+Grade 6,Term 1,English,Letter writing
+Grade 6,Term 1,English,Phonics and spelling
+Grade 6,Term 2,English,Punctuation
+Grade 6,Term 2,English,Reading comprehension
+Grade 6,Term 3,English,Listening and speaking
+Grade 6,Term 3,English,Poetry
+Grade 6,Term 1,Mathematics,Fractions
+Grade 6,Term 1,Mathematics,Money
+Grade 6,Term 2,Mathematics,Addition and subtraction
+Grade 6,Term 2,Mathematics,Data handling
+Grade 6,Term 3,Mathematics,Shapes and space
+Grade 6,Term 3,Mathematics,Multiplication tables
+Grade 6,Term 1,Shona,Girama
+Grade 6,Term 1,Shona,Kuverenga
+Grade 6,Term 2,Shona,Tsumo nemadimikira
+Grade 6,Term 2,Shona,Mitauro yechivanhu
+Grade 6,Term 3,Shona,Detembo
+Grade 6,Term 3,Shona,Kunyora rondedzero
+Grade 6,Term 1,Science & Technology,The human body
+Grade 6,Term 1,Science & Technology,Health and hygiene
+Grade 6,Term 2,Science & Technology,Energy
+Grade 6,Term 2,Science & Technology,Materials
+Grade 6,Term 3,Science & Technology,Living things
+Grade 6,Term 3,Science & Technology,Plants and growth
+Grade 6,Term 1,Social Science,Heritage and culture
+Grade 6,Term 1,Social Science,My family and community
+Grade 6,Term 2,Social Science,Transport and communication
+Grade 6,Term 2,Social Science,Rights and responsibilities
+Grade 6,Term 3,Social Science,Maps and directions
+Grade 6,Term 3,Social Science,National symbols
+Grade 6,Term 1,PE & Arts,Music and rhythm
+Grade 6,Term 1,PE & Arts,Indigenous games
+Grade 6,Term 2,PE & Arts,Ball skills
+Grade 6,Term 2,PE & Arts,Traditional dance
+Grade 6,Term 3,PE & Arts,Drawing and colour
+Grade 6,Term 3,PE & Arts,Drama
+Grade 7,Term 1,English,Reading comprehension
+Grade 7,Term 1,English,Punctuation
+Grade 7,Term 2,English,Letter writing
+Grade 7,Term 2,English,Grammar: nouns and verbs
+Grade 7,Term 3,English,Listening and speaking
+Grade 7,Term 3,English,Poetry
+Grade 7,Term 1,Mathematics,Multiplication tables
+Grade 7,Term 1,Mathematics,Fractions
+Grade 7,Term 2,Mathematics,Shapes and space
+Grade 7,Term 2,Mathematics,Number and place value
+Grade 7,Term 3,Mathematics,Money
+Grade 7,Term 3,Mathematics,Data handling
+Grade 7,Term 1,Shona,Mitauro yechivanhu
+Grade 7,Term 1,Shona,Nyaya nengano
+Grade 7,Term 2,Shona,Tsumo nemadimikira
+Grade 7,Term 2,Shona,Kunyora rondedzero
+Grade 7,Term 3,Shona,Kuverenga
+Grade 7,Term 3,Shona,Detembo
+Grade 7,Term 1,Science & Technology,Energy
+Grade 7,Term 1,Science & Technology,The human body
+Grade 7,Term 2,Science & Technology,Materials
+Grade 7,Term 2,Science & Technology,Living things
+Grade 7,Term 3,Science & Technology,Simple machines
+Grade 7,Term 3,Science & Technology,Weather
+Grade 7,Term 1,Social Science,National symbols
+Grade 7,Term 1,Social Science,Rights and responsibilities
+Grade 7,Term 2,Social Science,My family and community
+Grade 7,Term 2,Social Science,Transport and communication
+Grade 7,Term 3,Social Science,Our school
+Grade 7,Term 3,Social Science,Maps and directions
+Grade 7,Term 1,PE & Arts,Drama
+Grade 7,Term 1,PE & Arts,Indigenous games
+Grade 7,Term 2,PE & Arts,Music and rhythm
+Grade 7,Term 2,PE & Arts,Traditional dance
+Grade 7,Term 3,PE & Arts,Ball skills
+Grade 7,Term 3,PE & Arts,Athletics
